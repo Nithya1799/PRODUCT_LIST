@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Management Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1> Product Management Dashboard</h1>
+    <div class="controls">
+      <input type="text" id="search" placeholder="Search product..." />
+
+      <select id="categoryFilter">
+        <option value="All">All</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Clothing">Clothing</option>
+        <option value="Books">Books</option>
+      </select>
+
+      <select id="sort">
+        <option value="">Sort By</option>
+        <option value="priceLowHigh">Price: Low → High</option>
+        <option value="priceHighLow">Price: High → Low</option>
+        <option value="ratingHighLow">Rating: High → Low</option>
+      </select>
+
+      <div class="cart">
+         <span id="cartCount">0</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="productContainer" class="grid"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>
